@@ -1,6 +1,7 @@
 import os
 import sys
 
+# One sentence, 199 characters: broth, noodles, toppings, finishing oil.
 RECIPE = (
     "Simmer 500ml dashi-chicken broth with 2 tbsp soy tare, 1 tbsp miso, "
     "ginger; boil fresh alkaline noodles 90s; top chashu, jammy 6½-min "
