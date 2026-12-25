@@ -10,6 +10,8 @@ RECIPE = (
 
 
 def main():
+    # Self-check: exactly one line of 199 characters before printing.
+    assert "\n" not in RECIPE and len(RECIPE) == 199, len(RECIPE)
     print(RECIPE)
     try:
         os.makedirs("/output", exist_ok=True)
